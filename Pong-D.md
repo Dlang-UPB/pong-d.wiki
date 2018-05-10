@@ -108,11 +108,11 @@ If implemented correctly, the ball should bounce off the player's racket on coll
 
 After a couple of collisions with the players, the ball will now leave the screen through the top or bottom part of the screen.
 In order to check if we're exiting the screen area, we will use `state.limits`. If `ball.pos.y` is lower than `state.limits[0]` (bottom of the screen) or it's higher than `state.limits[1]` (top of the screen), we want the ball to bounce. <br><br>
-Similar to the logic of bouncing the ball of the racket, instead of negating `ball.speed.x`, we will now negate `ball.speed.y`.
+Similar to the logic of bouncing the ball off the racket, instead of negating `ball.speed.x`, we will now negate `ball.speed.y`.
 
 If implemented correctly, the ball should bounce off the bottom and top part of the screen.
 
-# Task 6 - Check ball collision with the top and bottom of the screen
+# Task 6 - Keep a score
 * In order to solve this task, you only need to write code only under `TODO 6`, inside the `checkGameOver` function.
 
 Now that we have a functional pong, we want to add some replay value to the game. Whenever any player wins a round, we want to increment the score for that player and restart the round. We are going to implement the `checkGameOver` which has to return `true` if either player wins and `false` otherwise.<br><br>

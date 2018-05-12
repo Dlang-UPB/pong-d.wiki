@@ -112,7 +112,7 @@ Similar to the logic of bouncing the ball off the racket, instead of negating `b
 
 If implemented correctly, the ball should bounce off the bottom and top part of the screen.
 
-# Task 6 - Keep a score
+# Task 6 - Keep the score
 * In order to solve this task, you only need to write code only under `TODO 6`, inside the `checkGameOver` function.
 
 Now that we have a functional pong, we want to add some replay value to the game. Whenever any player wins a round, we want to increment the score for that player and restart the round. We are going to implement the `checkGameOver` which has to return `true` if either player wins and `false` otherwise.<br><br>
